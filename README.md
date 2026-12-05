@@ -16,15 +16,18 @@ This repository hosts compiled runtime configs, portable toolchain stubs, and pr
 
 ```text
 .
-├── CNAME                         # Host routing override for telemetry/registry mirrors
-├── index.html                    # Static runtime manifest endpoint
-├── style.css                     # Baseline inspection styling for local preview
-├── subclinical.html              # Legacy shell profiling diagnostics profile
-├── ai-ethics.html                # Automated policy & pipeline safety check stubs
-├── toolkits.html                 # Automated profiling toolkits & utility helpers
-├── governance.html               # CI/CD compliance policies & workspace governance
-├── team.html                     # Maintainer keyring & runner node allocation specs
-├── paper-subclinical-llm.html    # Trace log: subclinical latency profiling specs
-├── paper-crisis-guardrails.html  # Safety monitor spec: containment & failover guardrails
-├── paper-caregiver-ai.html       # Daemon runtime spec: worker & watchdog configs
-└── docs/                         # Runtime specifications and deployment registries
+├── CNAME                         # Custom domain binding (humanistic-care.org)
+├── README.md                     # Repository documentation & layout manifest
+├── robots.txt                    # Search engine crawler directives & sitemap pointer
+├── sitemap.xml                   # XML sitemap covering index and 8 subpages
+├── index.html                    # Home page (Humanistic Care Research Initiative)
+├── style.css                     # Shared baseline stylesheet
+├── subclinical.html              # Sub-clinical Care section page
+├── ai-ethics.html                # AI & Ethics section page
+├── toolkits.html                 # Open Toolkits & SADB-2026 datasets page
+├── governance.html               # Governance & Ethical Charter page
+├── team.html                     # Investigators & API compute protocol page
+├── paper-subclinical-llm.html    # Working Paper 01: Sub-clinical distress & LLMs
+├── paper-crisis-guardrails.html  # Working Paper 02: Crisis hallucinations & guardrails
+└── paper-caregiver-ai.html       # Working Paper 03: Caregiver cognitive offloading & AI
+```
