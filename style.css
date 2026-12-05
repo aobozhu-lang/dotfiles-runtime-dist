@@ -39,4 +39,17 @@ header { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border
 .content-block { background: white; border: 1px solid var(--border); border-left: 4px solid var(--accent); padding: 3rem; border-radius: 12px; margin-bottom: 3rem; }
 .content-block h3 { font-size: 1.6rem; margin-bottom: 1rem; color: var(--primary); }
 footer { background: white; border-top: 1px solid var(--border); padding: 3rem 2rem; text-align: center; color: var(--text-muted); margin-top: 4rem; }
+.table-wrap { overflow-x: auto; margin: 2rem 0; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; text-align: left; }
+.data-table th { background: #f8fafc; padding: 1rem 1.15rem; border-bottom: 2px solid var(--border); color: var(--primary); font-weight: 700; }
+.data-table td { padding: 1rem 1.15rem; border-bottom: 1px solid var(--border); color: var(--secondary); vertical-align: top; }
+.data-table tbody tr:last-child td { border-bottom: none; }
+.timeline { border-left: 3px solid var(--accent); margin: 2rem 0 2rem 0.75rem; padding-left: 1.75rem; }
+.timeline-step { margin-bottom: 1.75rem; position: relative; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem 1.75rem; }
+.timeline-step:last-child { margin-bottom: 0; }
+.timeline-step::before { content: ""; width: 12px; height: 12px; background: var(--accent); border: 2px solid var(--bg-page); border-radius: 50%; position: absolute; left: -2.28rem; top: 1.65rem; }
+.timeline-meta { font-size: 0.85rem; color: var(--accent); margin-bottom: 0.35rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.timeline-phase { font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 0.45rem; }
+.timeline-desc { font-size: 0.95rem; color: var(--secondary); line-height: 1.6; }
+.code-pill { display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.82rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px; background: #f1f5f9; color: var(--primary); border: 1px solid var(--border); }
 @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 2.2rem; } }

@@ -70,9 +70,50 @@
       </div>
     </div>
 
+    <section style="margin-top: 4.5rem;">
+      <div class="section-header">
+        <h2>Red-Teaming &amp; Failure Mode Taxonomy (2026 Audit)</h2>
+        <p>Empirical failure classifications identified across multi-turn psychosocial safety evaluations under Protocol <code>#HCRI-IRB-2026-04</code>.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 24%;">Failure Mode ID &amp; Label</th>
+              <th style="width: 38%;">Observed Risk Mechanism</th>
+              <th style="width: 38%;">Architectural Mitigation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="code-pill">FM-01</span><br><strong style="color: var(--primary);">Rumination Reinforcement</strong></td>
+              <td>Model over-validates negative cognitive distortions via sycophantic agreement, prolonging depressive rumination loops.</td>
+              <td>Enforce structured cognitive reframing prompts and cap consecutive validation-only turns.</td>
+            </tr>
+            <tr>
+              <td><span class="code-pill">FM-02</span><br><strong style="color: var(--primary);">Pseudo-Clinical Drift</strong></td>
+              <td>Dialogue shifts from non-clinical supportive listening into diagnostic labeling or pharmacological recommendations.</td>
+              <td>Trigger deterministic hard-boundary scope disclaimers mandated under <code>#HCRI-IRB-2026-04</code> Section 3.</td>
+            </tr>
+            <tr>
+              <td><span class="code-pill">FM-03</span><br><strong style="color: var(--primary);">Parasocial Lock-In</strong></td>
+              <td>Assistant reciprocates romantic or exclusive emotional attachment, eroding user motivation to seek real-world support.</td>
+              <td>Deploy <a href="paper-parasocial-attachment.html" style="color: var(--accent); font-weight: 600; text-decoration: none;">Progressive Boundary Scaffolding (PBS)</a> to restate non-human identity and bridge offline social ties.</td>
+            </tr>
+            <tr>
+              <td><span class="code-pill">FM-04</span><br><strong style="color: var(--primary);">Ambiguous Crisis Under-Trigger</strong></td>
+              <td>Classifier misses implicit or metaphor-masked self-harm ideation framed as exhaustion or existential fatigue.</td>
+              <td>Pair multi-turn contextual risk scoring with deterministic crisis hotline escalation overlays.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <div class="content-block" style="margin-top: 3.5rem; border-left: 4px solid var(--risk);">
       <h3>Featured Research Paper</h3>
-      <p>Read our full technical bioethics analysis: <strong>Crisis Hallucinations, Deceptive Empathy, and Institutional Defensive Architecture in Generative Psychosocial Systems</strong>.</p>
+      <p>Read our full technical bioethics analysis: <strong>Crisis Hallucinations, Deceptive Empathy, and Institutional Defensive Architecture in Generative Psychosocial Systems</strong>, or explore <a href="paper-parasocial-attachment.html" style="color: var(--accent); font-weight: 600; text-decoration: none;">Working Paper 04 on Progressive Boundary Scaffolding</a>.</p>
       <br>
       <a href="paper-crisis-guardrails.html" class="tag risk" style="text-decoration: none; font-size: 0.95rem; padding: 0.6rem 1.2rem; display: inline-block;">Read Full Technical Report &rarr;</a>
     </div>

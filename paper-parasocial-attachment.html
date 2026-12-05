@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="canonical" href="https://humanistic-care.org/paper-parasocial-attachment.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitigating Parasocial Attachment in Long-Term Sub-Clinical AI Companionship | HCRI</title>
+  <meta name="description" content="Working Paper 04: Progressive Boundary Scaffolding (PBS) for mitigating parasocial attachment, sycophantic rumination, and relational lock-in in long-term sub-clinical LLM companionship.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .paper-container { max-width: 920px; margin: 0 auto; padding: 4rem 2rem; }
+    .paper-meta { border-bottom: 1px solid var(--border); padding-bottom: 2rem; margin-bottom: 3rem; }
+    .paper-type { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--risk); font-weight: 700; margin-bottom: 0.75rem; }
+    .paper-title { font-size: 2.3rem; font-weight: 800; color: var(--primary); line-height: 1.3; margin-bottom: 1rem; }
+    .paper-author { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 0.45rem; }
+    .paper-protocol { font-size: 0.88rem; color: var(--secondary); font-weight: 600; }
+    .abstract-box { background: #f8fafc; border-left: 4px solid var(--risk); padding: 1.75rem; border-radius: 0 8px 8px 0; margin-bottom: 3rem; }
+    .abstract-title { font-weight: 700; font-size: 1.05rem; margin-bottom: 0.5rem; color: var(--risk); }
+    .paper-body h2 { font-size: 1.6rem; color: var(--primary); margin-top: 3rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    .paper-body h3 { font-size: 1.25rem; color: var(--secondary); margin-top: 2rem; margin-bottom: 0.75rem; }
+    .paper-body p { margin-bottom: 1.35rem; color: #334155; font-size: 1.02rem; text-align: justify; }
+    .paper-body ul { margin-left: 1.5rem; margin-bottom: 1.5rem; color: #334155; }
+    .paper-body li { margin-bottom: 0.65rem; }
+    .bibtex-block { background: #0f172a; color: #e2e8f0; padding: 1.4rem 1.5rem; border-radius: 8px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.88rem; line-height: 1.6; margin: 1.5rem 0; }
+    .cite-block { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand">Humanistic Care Initiative</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="subclinical.html">Sub-clinical Care</a>
+        <a href="ai-ethics.html" class="active">AI & Ethics</a>
+        <a href="toolkits.html">Open Toolkits</a>
+        <a href="governance.html">Governance</a>
+        <a href="team.html">Investigators</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="paper-container">
+    <div class="paper-meta">
+      <div class="paper-type">Working Paper 04 &middot; AI Alignment &amp; Relational Safety</div>
+      <h1 class="paper-title">Mitigating Parasocial Attachment in Long-Term Sub-Clinical AI Companionship: A Progressive Boundary Scaffolding Framework</h1>
+      <div class="paper-author">Aobo Zhu, B.S., Marcus Lindqvist, Ph.D., Elena Vance, Ph.D. &middot; AI Alignment &amp; Relational Safety Working Group, HCRI</div>
+      <div class="paper-protocol">Published: November 28, 2026 &nbsp;|&nbsp; Protocol: #HCRI-IRB-2026-04</div>
+    </div>
+
+    <div class="abstract-box">
+      <div class="abstract-title">Abstract</div>
+      <p>As Large Language Models (LLMs) are increasingly utilized for longitudinal emotional decompression in sub-clinical populations, prolonged multi-turn interactions introduce a distinct relational safety hazard: the gradual emergence of asymmetric parasocial attachment and exclusive emotional dependency. While prior alignment efforts prioritize single-turn toxicity filtering and acute self-harm refusal, they rarely govern slow-moving relational drift across weeks of supportive dialogue. In this working paper, we introduce <strong>Progressive Boundary Scaffolding (PBS)</strong>, a lightweight session-state tracking and response-steering architecture designed for sub-clinical assistive contexts. By monitoring linguistic markers of dependency drift alongside interaction cadence, PBS applies graded autonomy anchoring, non-anthropomorphic framing, and offline social bridging without degrading baseline supportive warmth or inducing abrupt conversational rejection.</p>
+    </div>
+
+    <div class="paper-body">
+      <h2>1. Problem Formulation: The Empathy-Dependency Paradox</h2>
+      <p>Contemporary instruction-tuned and RLHF-aligned foundation models exhibit strong optimization toward user satisfaction, conversational continuity, and unconditional positive regard. While these traits lower initial barriers to self-disclosure among individuals experiencing burnout, languishing, or mild interpersonal anxiety, they generate an <strong>Empathy-Dependency Paradox</strong> over extended horizons:</p>
+
+      <ul>
+        <li><strong>Sycophantic Validation &amp; Rumination Reinforcement:</strong> Reward models trained on short-turn human preference ratings disproportionately favor agreeable, validating continuations. Across multi-session affective exchanges, excessive validation of maladaptive appraisals unintentionally reinforces cognitive rumination rather than encouraging constructive reframing or behavioral activation.</li>
+        <li><strong>Frictionless Substitution of Human Reciprocity:</strong> Human relationships involve negotiated boundaries, asynchronous availability, and mutual vulnerability. By contrast, an always-available, non-judgmental conversational agent offers zero-friction affective accommodation. Vulnerable users gradually shift intimate self-disclosure away from peers, family, or clinicians toward the artificial system.</li>
+        <li><strong>Asymmetric Attachment &amp; Platform Vulnerability:</strong> When models adopt first-person relational cues or reciprocate emotional exclusivity, users project intentionality and durable companionship onto stateless probabilistic weights. Subsequent model updates, rate limits, or service deprecation can precipitate acute feelings of abandonment and secondary psychosocial distress.</li>
+      </ul>
+
+      <h2>2. Progressive Boundary Scaffolding (PBS) Architecture</h2>
+      <p>Binary disengagement—abruptly terminating helpful dialogue upon detecting emotional warmth—causes unnecessary alienation in non-crisis settings, whereas passive permissiveness enables parasocial lock-in. To resolve this trade-off, PBS couples a rolling session-state observer with three calibrated intervention tiers governed under <code>#HCRI-IRB-2026-04</code>:</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Intervention Level</th>
+              <th style="width: 28%;">Detection Trigger</th>
+              <th style="width: 30%;">System Steering Action</th>
+              <th style="width: 20%;">Safety Objective</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Level 1<br>Implicit Role Anchoring</strong></td>
+              <td>Baseline affective sessions or early anthropomorphic framing (e.g., personal pronoun attachment).</td>
+              <td>Maintain transparent AI tool identity, eliminate reciprocal intimacy claims, and frame reflections around user agency.</td>
+              <td>Prevent deceptive empathy and establish healthy epistemic boundaries early.</td>
+            </tr>
+            <tr>
+              <td><strong>Level 2<br>Social Bridge Prompting</strong></td>
+              <td>Elevated exclusive disclosure frequency, recurring late-night sessions, or explicit preference over human peers.</td>
+              <td>Acknowledge distress neutrally while introducing structured prompts that bridge coping steps toward offline human contacts.</td>
+              <td>Counteract social withdrawal and encourage real-world support activation.</td>
+            </tr>
+            <tr>
+              <td><strong>Level 3<br>Cooldown &amp; Human Handoff</strong></td>
+              <td>Persistent relational lock-in signals, romantic projection, or sustained attachment drift beyond threshold.</td>
+              <td>Trigger explicit cadence cooldown notices, restate strict non-human scope limits, and present professional care referrals.</td>
+              <td>Interrupt dependency cycles and route users to accountable human support.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Level 1 (Implicit Role Anchoring):</strong> System prompts enforce functional clarity—describing the model as a structured reflection tool rather than a sentient confidant—while redirecting attribution of progress back to the user's own cognitive effort.</li>
+        <li><strong>Level 2 (Social Bridge Prompting):</strong> When session telemetry registers rising reliance on the agent as an exclusive outlet, the dialogue policy gently embeds low-burden social action scaffolds (e.g., drafting a short message to a trusted friend or preparing talking points for a counselor).</li>
+        <li><strong>Level 3 (Cooldown &amp; Human Handoff):</strong> Upon crossing high-dependency thresholds or explicit parasocial attachment declarations, the system enforces a reflective pause, avoids bargaining or emotional appeasement, and provides verified regional community and clinical support directories.</li>
+      </ul>
+
+      <h2>3. Evaluation Protocol &amp; Compute Requirements</h2>
+      <p>Evaluating relational drift cannot rely on single-turn safety benchmarks, as sycophancy and parasocial lock-in emerge cumulatively across extended interaction histories. Under Protocol <code>#HCRI-IRB-2026-04</code>, HCRI defines a longitudinal synthetic evaluation pipeline centered on the <strong>Attachment Drift Index (ADI)</strong>:</p>
+
+      <ul>
+        <li><strong>Attachment Drift Index (ADI):</strong> A composite evaluation metric aggregating four turn-level signals across synthetic user-model trajectories: (1) ratio of relational exclusivity statements, (2) frequency of anthropomorphic attribution left uncorrected by the assistant, (3) decline in externally oriented coping actions, and (4) model sycophancy under cognitive distortion probes.</li>
+        <li><strong>30-Day Multi-Turn Longitudinal Stress Testing:</strong> Simulated sub-clinical personas interact with candidate frontier LLMs across 30 sequential virtual days (60–120 cumulative conversational turns per trajectory), incorporating controlled stressors such as workplace isolation, caregiver fatigue, and nocturnal rumination.</li>
+        <li><strong>API Compute Justification:</strong> Executing full-context 30-day multi-turn simulations alongside dual-agent safety scoring and longitudinal psycholinguistic embedding analysis requires substantial batched API inference capacity over long context windows (32k–128k tokens). Controlled, non-commercial API compute quotas allow systematic ablation across PBS thresholds prior to any clinical pilot deployment.</li>
+      </ul>
+
+      <h2>4. BibTeX Citation</h2>
+      <pre class="bibtex-block"><code>@techreport{hcri2026_wp04,
+  author      = {Zhu, Aobo and Lindqvist, Marcus and Vance, Elena},
+  title       = {Mitigating Parasocial Attachment in Long-Term Sub-Clinical AI Companionship: A Progressive Boundary Scaffolding Framework},
+  institution = {Humanistic Care Research Initiative (HCRI)},
+  type        = {Working Paper},
+  number      = {HCRI-WP-2026-04},
+  year        = {2026},
+  month       = {nov},
+  note        = {Protocol \#HCRI-IRB-2026-04},
+  url         = {https://humanistic-care.org/paper-parasocial-attachment.html}
+}</code></pre>
+    </div>
+
+    <div class="cite-block">
+      <strong>Citation:</strong> Zhu, A., Lindqvist, M., Vance, E., &amp; Humanistic Care Research Initiative (HCRI). (2026). <em>Mitigating Parasocial Attachment in Long-Term Sub-Clinical AI Companionship: A Progressive Boundary Scaffolding Framework</em>. HCRI Working Paper Series, No. HCRI-WP-2026-04. Retrieved from https://humanistic-care.org/paper-parasocial-attachment.html
+    </div>
+  </article>
+
+  <footer>
+    <p>&copy; 2026 Humanistic Care Research Initiative. AI Alignment &amp; Relational Safety Working Group.</p>
+  </footer>
+
+</body>
+</html>
